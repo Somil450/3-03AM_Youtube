@@ -1,0 +1,270 @@
+ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.1.0 (Rev2, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libsvtjpegxs --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+  libavutil      61.  1.101 / 61.  1.101
+  libavcodec     63.  1.101 / 63.  1.101
+  libavformat    63.  1.101 / 63.  1.101
+  libavdevice    63.  1.101 / 63.  1.101
+  libavfilter    12.  1.101 / 12.  1.101
+  libswscale     10.  1.101 / 10.  1.101
+  libswresample   7.  1.101 /  7.  1.101
+Input #0, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_sleeping_phone_buzz_1791017379769.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 151250 kb/s
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #1, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\phone_screen_whatsapp_voice_1791017403568.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 106549 kb/s
+  Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #2, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_shocked_face_phone_1791017482267.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 149296 kb/s
+  Stream #2:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #3, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_holding_phone_scared_1791030165441.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 172593 kb/s
+  Stream #3:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #4, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\hostel_room_bg_1791008254263.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 163736 kb/s
+  Stream #4:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1024x1024 [SAR 300:300 DAR 1:1], 25 fps, 25 tbr, 25 tbn
+Input #5, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_holding_phone_scared_1791030165441.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 172593 kb/s
+  Stream #5:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #6, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_shocked_face_phone_1791017482267.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 149296 kb/s
+  Stream #6:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+[in#7/mp3 @ 000001ae1038f9c0] Estimating duration from bitrate, this may be inaccurate
+Input #7, mp3, from 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\continuous\scene_01_first_note.wav':
+  Duration: 00:00:44.57, start: 0.000000, bitrate: 48 kb/s
+  Stream #7:0: Audio: mp3 (mp3float), 24000 Hz, mono, fltp, 48 kb/s
+Stream mapping:
+  Stream #0:0 (mjpeg) -> scale:default
+  Stream #1:0 (mjpeg) -> scale:default
+  Stream #2:0 (mjpeg) -> scale:default
+  Stream #3:0 (mjpeg) -> scale:default
+  Stream #4:0 (mjpeg) -> scale:default
+  Stream #5:0 (mjpeg) -> scale:default
+  Stream #6:0 (mjpeg) -> scale:default
+  concat:out:v0 -> Stream #0:0 (libx264)
+  Stream #7:0 -> #0:1 (mp3 (mp3float) -> aac (native))
+Press [q] to stop, [?] for help
+[aac @ 000001ae0c9c1940] Too many bits 8192.000000 > 6144 per frame requested, clamping to max
+[swscaler @ 000001ae10523200] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001ae14287200] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001ae1898a240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001ae190b9200] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001ae1a073700] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001ae1a6f0b00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001ae1ac360c0] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 000001ae0c9c20c0] using SAR=1/1
+[libx264 @ 000001ae0c9c20c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001ae0c9c20c0] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001ae0c9c20c0] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=24 lookahead_threads=4 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\video\continuous\scene_01_first_note.mp4':
+  Metadata:
+    encoder         : Lavf63.1.101
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 12800 tbn
+    Metadata:
+      encoder         : Lavc63.1.101 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 24000 Hz, mono, fltp, 144 kb/s
+    Metadata:
+      encoder         : Lavc63.1.101 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=00:00:00.89 bitrate=   0.4kbits/s speed=1.72x elapsed=0:00:00.52    frame=    2 fps=1.9 q=28.0 size=       0KiB time=00:00:02.68 bitrate=   0.1kbits/s speed=2.59x elapsed=0:00:01.03    frame=   45 fps= 29 q=28.0 size=    1024KiB time=00:00:04.39 bitrate=1908.9kbits/s speed=2.83x elapsed=0:00:01.55    frame=   85 fps= 41 q=28.0 size=    1792KiB time=00:00:06.01 bitrate=2440.2kbits/s speed=2.91x elapsed=0:00:02.06    frame=  126 fps= 49 q=28.0 size=    2304KiB time=00:00:07.68 bitrate=2457.7kbits/s speed=2.97x elapsed=0:00:02.58    frame=  168 fps= 54 q=28.0 size=    2816KiB time=00:00:09.34 bitrate=2468.9kbits/s speed=3.02x elapsed=0:00:03.09    frame=  185 fps= 51 q=28.0 size=    2816KiB time=00:00:10.02 bitrate=2300.8kbits/s speed=2.78x elapsed=0:00:03.61    frame=  185 fps= 45 q=28.0 size=    2816KiB time=00:00:10.02 bitrate=2300.8kbits/s speed=2.43x elapsed=0:00:04.12    frame=  185 fps= 40 q=28.0 size=    2816KiB time=00:00:10.02 bitrate=2300.8kbits/s speed=2.16x elapsed=0:00:04.65    frame=  185 fps= 36 q=28.0 size=    2816KiB time=00:00:10.02 bitrate=2300.8kbits/s speed=1.94x elapsed=0:00:05.16    frame=  199 fps= 35 q=28.0 size=    3072KiB time=00:00:10.02 bitrate=2509.9kbits/s speed=1.77x elapsed=0:00:05.66    frame=  236 fps= 38 q=28.0 size=    4096KiB time=00:00:10.02 bitrate=3346.6kbits/s speed=1.62x elapsed=0:00:06.19    frame=  273 fps= 41 q=28.0 size=    5120KiB time=00:00:10.96 bitrate=3825.1kbits/s speed=1.63x elapsed=0:00:06.71    frame=  297 fps=1.1 q=28.0 size=    5632KiB time=00:00:11.94 bitrate=3862.0kbits/s speed=0.0435x elapsed=0:04:34.69    frame=  313 fps=1.1 q=28.0 size=    6144KiB time=00:00:12.62 bitrate=3985.3kbits/s speed=0.0459x elapsed=0:04:35.21    frame=  333 fps=1.2 q=28.0 size=    6400KiB time=00:00:13.35 bitrate=3925.9kbits/s speed=0.0484x elapsed=0:04:35.72    frame=  359 fps=1.3 q=28.0 size=    7168KiB time=00:00:14.54 bitrate=4036.0kbits/s speed=0.0527x elapsed=0:04:36.24    frame=  385 fps=1.4 q=28.0 size=    8704KiB time=00:00:15.65 bitrate=4553.6kbits/s speed=0.0566x elapsed=0:04:36.76    frame=  413 fps=1.5 q=28.0 size=   10240KiB time=00:00:16.72 bitrate=5015.5kbits/s speed=0.0603x elapsed=0:04:37.28    frame=  443 fps=1.6 q=28.0 size=   11776KiB time=00:00:17.83 bitrate=5409.1kbits/s speed=0.0642x elapsed=0:04:37.80    frame=  475 fps=1.7 q=28.0 size=   13312KiB time=00:00:19.20 bitrate=5679.8kbits/s speed=0.069x elapsed=0:04:38.33    frame=  501 fps=1.8 q=28.0 size=   14848KiB time=00:00:20.26 bitrate=6001.7kbits/s speed=0.0727x elapsed=0:04:38.84    frame=  538 fps=1.9 q=28.0 size=   16384KiB time=00:00:21.67 bitrate=6192.4kbits/s speed=0.0776x elapsed=0:04:39.37    frame=  570 fps=2.0 q=28.0 size=   17920KiB time=00:00:22.82 bitrate=6431.1kbits/s speed=0.0816x elapsed=0:04:39.88    frame=  603 fps=2.2 q=25.0 size=   19200KiB time=00:00:24.19 bitrate=6501.6kbits/s speed=0.0863x elapsed=0:04:40.38    frame=  635 fps=2.3 q=28.0 size=   21248KiB time=00:00:25.42 bitrate=6845.0kbits/s speed=0.0905x elapsed=0:04:40.90    frame=  666 fps=2.4 q=28.0 size=   23808KiB time=00:00:26.66 bitrate=7313.8kbits/s speed=0.0948x elapsed=0:04:41.42    frame=  702 fps=2.5 q=28.0 size=   26368KiB time=00:00:28.33 bitrate=7624.5kbits/s speed= 0.1x elapsed=0:04:41.93    frame=  734 fps=2.6 q=28.0 size=   28416KiB time=00:00:29.52 bitrate=7884.2kbits/s speed=0.105x elapsed=0:04:42.45    frame=  769 fps=2.7 q=28.0 size=   29440KiB time=00:00:30.84 bitrate=7818.1kbits/s speed=0.109x elapsed=0:04:42.97    frame=  810 fps=2.9 q=28.0 size=   30208KiB time=00:00:35.15 bitrate=7038.8kbits/s speed=0.124x elapsed=0:04:43.48    frame=  858 fps=3.0 q=28.0 size=   31488KiB time=00:00:37.07 bitrate=6957.1kbits/s speed=0.131x elapsed=0:04:44.00    frame=  898 fps=3.2 q=28.0 size=   32512KiB time=00:00:38.69 bitrate=6882.4kbits/s speed=0.136x elapsed=0:04:44.51    frame=  942 fps=3.3 q=28.0 size=   33536KiB time=00:00:40.44 bitrate=6792.1kbits/s speed=0.142x elapsed=0:04:45.03    frame=  980 fps=3.4 q=28.0 size=   34816KiB time=00:00:41.98 bitrate=6793.4kbits/s speed=0.147x elapsed=0:04:45.55    frame= 1021 fps=3.6 q=28.0 size=   36096KiB time=00:00:43.60 bitrate=6781.3kbits/s speed=0.152x elapsed=0:04:46.06    frame= 1060 fps=3.7 q=28.0 size=   36864KiB time=N/A bitrate=N/A speed=N/A elapsed=0:04:46.57    [out#0/mp4 @ 000001ae0ee74940] video:37613KiB audio:524KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.074271%
+frame= 1114 fps=3.9 q=-1.0 Lsize=   38166KiB time=00:00:44.54 bitrate=7019.0kbits/s speed=0.155x elapsed=0:04:47.03    
+[libx264 @ 000001ae0c9c20c0] frame I:8     Avg QP:22.40  size:433827
+[libx264 @ 000001ae0c9c20c0] frame P:281   Avg QP:25.00  size: 95108
+[libx264 @ 000001ae0c9c20c0] frame B:825   Avg QP:26.91  size: 10084
+[libx264 @ 000001ae0c9c20c0] consecutive B-frames:  1.1%  0.4%  0.5% 98.0%
+[libx264 @ 000001ae0c9c20c0] mb I  I16..4: 10.2% 67.7% 22.1%
+[libx264 @ 000001ae0c9c20c0] mb P  I16..4:  0.2%  2.6%  0.1%  P16..4: 58.8% 12.3% 13.6%  0.0%  0.0%    skip:12.4%
+[libx264 @ 000001ae0c9c20c0] mb B  I16..4:  0.3%  0.2%  0.0%  B16..8: 39.9%  0.7%  0.1%  direct: 1.3%  skip:57.5%  L0:54.7% L1:42.3% BI: 2.9%
+[libx264 @ 000001ae0c9c20c0] 8x8 transform intra:71.2% inter:82.6%
+[libx264 @ 000001ae0c9c20c0] coded y,uvDC,uvAC intra: 70.1% 99.9% 99.5% inter: 11.5% 32.0% 12.4%
+[libx264 @ 000001ae0c9c20c0] i16 v,h,dc,p: 74% 14%  9%  3%
+[libx264 @ 000001ae0c9c20c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13%  9% 41%  6%  6%  7%  6%  6%  6%
+[libx264 @ 000001ae0c9c20c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14%  9% 17%  9% 11% 14%  9%  9%  8%
+[libx264 @ 000001ae0c9c20c0] i8c dc,h,v,p: 83%  4%  6%  6%
+[libx264 @ 000001ae0c9c20c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000001ae0c9c20c0] ref P L0: 32.0%  8.3% 48.6% 11.1%
+[libx264 @ 000001ae0c9c20c0] ref B L0: 60.1% 32.9%  7.0%
+[libx264 @ 000001ae0c9c20c0] ref B L1: 85.9% 14.1%
+[libx264 @ 000001ae0c9c20c0] kb/s:6914.75
+[aac @ 000001ae0c9c1940] Qavg: 65492.840
+ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.1.0 (Rev2, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libsvtjpegxs --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+  libavutil      61.  1.101 / 61.  1.101
+  libavcodec     63.  1.101 / 63.  1.101
+  libavformat    63.  1.101 / 63.  1.101
+  libavdevice    63.  1.101 / 63.  1.101
+  libavfilter    12.  1.101 / 12.  1.101
+  libswscale     10.  1.101 / 10.  1.101
+  libswresample   7.  1.101 /  7.  1.101
+Input #0, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\black_screen_303am_text_1791017531793.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 109270 kb/s
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #1, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_sleeping_phone_buzz_1791017379769.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 151250 kb/s
+  Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #2, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\phone_screen_whatsapp_voice_1791017403568.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 106549 kb/s
+  Stream #2:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #3, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_holding_phone_scared_1791030165441.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 172593 kb/s
+  Stream #3:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #4, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_shocked_face_phone_1791017482267.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 149296 kb/s
+  Stream #4:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #5, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_coughing_shocked_1791018997112.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 158568 kb/s
+  Stream #5:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #6, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_holding_phone_scared_1791030165441.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 172593 kb/s
+  Stream #6:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #7, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\phone_screen_whatsapp_voice_1791017403568.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 106549 kb/s
+  Stream #7:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #8, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_closing_eyes_1791030265937.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 140369 kb/s
+  Stream #8:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+[in#9/mp3 @ 0000016b78b64080] Estimating duration from bitrate, this may be inaccurate
+Input #9, mp3, from 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\continuous\scene_02_second_night.wav':
+  Duration: 00:00:55.73, start: 0.000000, bitrate: 48 kb/s
+  Stream #9:0: Audio: mp3 (mp3float), 24000 Hz, mono, fltp, 48 kb/s
+Stream mapping:
+  Stream #0:0 (mjpeg) -> scale:default
+  Stream #1:0 (mjpeg) -> scale:default
+  Stream #2:0 (mjpeg) -> scale:default
+  Stream #3:0 (mjpeg) -> scale:default
+  Stream #4:0 (mjpeg) -> scale:default
+  Stream #5:0 (mjpeg) -> scale:default
+  Stream #6:0 (mjpeg) -> scale:default
+  Stream #7:0 (mjpeg) -> scale:default
+  Stream #8:0 (mjpeg) -> scale:default
+  concat:out:v0 -> Stream #0:0 (libx264)
+  Stream #9:0 -> #0:1 (mp3 (mp3float) -> aac (native))
+Press [q] to stop, [?] for help
+[aac @ 0000016b767acdc0] Too many bits 8192.000000 > 6144 per frame requested, clamping to max
+[swscaler @ 0000016b7b0e1540] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b7edb9100] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b7f5f79c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b050ce240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b057b99c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b069c22c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b071aa6c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b08171e40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016b088caa80] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 0000016b767abf00] using SAR=1/1
+[libx264 @ 0000016b767abf00] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000016b767abf00] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000016b767abf00] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=24 lookahead_threads=4 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\video\continuous\scene_02_second_night.mp4':
+  Metadata:
+    encoder         : Lavf63.1.101
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 12800 tbn
+    Metadata:
+      encoder         : Lavc63.1.101 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 24000 Hz, mono, fltp, 144 kb/s
+    Metadata:
+      encoder         : Lavc63.1.101 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=00:00:00.89 bitrate=   0.4kbits/s speed=1.75x elapsed=0:00:00.51    frame=    1 fps=1.0 q=28.0 size=       0KiB time=00:00:02.64 bitrate=   0.1kbits/s speed=2.57x elapsed=0:00:01.02    frame=   37 fps= 24 q=28.0 size=     256KiB time=00:00:04.22 bitrate= 496.6kbits/s speed=2.73x elapsed=0:00:01.54    frame=   70 fps= 34 q=28.0 size=     512KiB time=00:00:05.41 bitrate= 774.1kbits/s speed=2.62x elapsed=0:00:02.06    frame=  103 fps= 40 q=25.0 size=    1024KiB time=00:00:06.74 bitrate=1244.4kbits/s speed=2.61x elapsed=0:00:02.58    frame=  139 fps= 45 q=28.0 size=    2304KiB time=00:00:08.19 bitrate=2304.0kbits/s speed=2.63x elapsed=0:00:03.11    frame=  173 fps= 48 q=28.0 size=    3072KiB time=00:00:09.51 bitrate=2645.0kbits/s speed=2.63x elapsed=0:00:03.62    frame=  185 fps= 45 q=28.0 size=    3328KiB time=00:00:10.02 bitrate=2719.1kbits/s speed=2.43x elapsed=0:00:04.13    frame=  185 fps= 40 q=28.0 size=    3328KiB time=00:00:10.02 bitrate=2719.1kbits/s speed=2.15x elapsed=0:00:04.65    frame=  185 fps= 36 q=28.0 size=    3328KiB time=00:00:10.02 bitrate=2719.1kbits/s speed=1.94x elapsed=0:00:05.17    frame=  185 fps= 32 q=28.0 size=    3328KiB time=00:00:10.02 bitrate=2719.1kbits/s speed=1.76x elapsed=0:00:05.69    frame=  217 fps= 35 q=28.0 size=    4096KiB time=00:00:10.02 bitrate=3346.6kbits/s speed=1.61x elapsed=0:00:06.21    frame=  253 fps= 38 q=28.0 size=    5120KiB time=00:00:10.28 bitrate=4079.0kbits/s speed=1.53x elapsed=0:00:06.73    frame=  287 fps= 40 q=28.0 size=    5888KiB time=00:00:11.56 bitrate=4171.6kbits/s speed=1.59x elapsed=0:00:07.25    frame=  321 fps= 41 q=28.0 size=    6656KiB time=00:00:13.05 bitrate=4176.3kbits/s speed=1.68x elapsed=0:00:07.77    frame=  357 fps= 43 q=28.0 size=    7424KiB time=00:00:14.50 bitrate=4192.4kbits/s speed=1.75x elapsed=0:00:08.29    frame=  395 fps= 45 q=28.0 size=    9472KiB time=00:00:15.91 bitrate=4875.7kbits/s speed=1.81x elapsed=0:00:08.80    frame=  431 fps= 46 q=28.0 size=   11264KiB time=00:00:17.28 bitrate=5340.0kbits/s speed=1.85x elapsed=0:00:09.33    frame=  467 fps= 47 q=28.0 size=   13056KiB time=00:00:18.94 bitrate=5645.9kbits/s speed=1.92x elapsed=0:00:09.85    frame=  501 fps= 48 q=28.0 size=   14336KiB time=00:00:20.13 bitrate=5831.6kbits/s speed=1.94x elapsed=0:00:10.37    frame=  529 fps= 49 q=28.0 size=   17152KiB time=00:00:21.41 bitrate=6560.1kbits/s speed=1.97x elapsed=0:00:10.88    frame=  554 fps= 49 q=28.0 size=   18944KiB time=00:00:22.22 bitrate=6981.3kbits/s speed=1.95x elapsed=0:00:11.39    frame=  585 fps= 49 q=28.0 size=   21248KiB time=00:00:23.55 bitrate=7390.6kbits/s speed=1.98x elapsed=0:00:11.91    frame=  613 fps= 49 q=28.0 size=   23552KiB time=00:00:24.61 bitrate=7837.1kbits/s speed=1.98x elapsed=0:00:12.43    frame=  637 fps= 49 q=28.0 size=   25344KiB time=00:00:25.64 bitrate=8096.6kbits/s speed=1.98x elapsed=0:00:12.94    frame=  661 fps= 49 q=28.0 size=   27904KiB time=00:00:26.66 bitrate=8572.1kbits/s speed=1.98x elapsed=0:00:13.45    frame=  690 fps= 49 q=28.0 size=   30720KiB time=00:00:27.77 bitrate=9060.3kbits/s speed=1.99x elapsed=0:00:13.98    frame=  713 fps= 49 q=28.0 size=   33024KiB time=00:00:28.71 bitrate=9421.4kbits/s speed=1.98x elapsed=0:00:14.52    frame=  739 fps= 49 q=28.0 size=   35840KiB time=00:00:29.65 bitrate=9901.1kbits/s speed=1.97x elapsed=0:00:15.03    frame=  767 fps= 49 q=28.0 size=   38656KiB time=00:00:30.76 bitrate=10294.0kbits/s speed=1.98x elapsed=0:00:15.55    frame=  793 fps= 49 q=28.0 size=   41472KiB time=00:00:31.70 bitrate=10716.9kbits/s speed=1.97x elapsed=0:00:16.07    frame=  824 fps= 50 q=28.0 size=   44288KiB time=00:00:33.06 bitrate=10972.0kbits/s speed=1.99x elapsed=0:00:16.59    frame=  852 fps= 50 q=28.0 size=   46848KiB time=00:00:34.13 bitrate=11243.5kbits/s speed=   2x elapsed=0:00:17.09    frame=  878 fps= 50 q=28.0 size=   49408KiB time=00:00:35.20 bitrate=11498.6kbits/s speed=   2x elapsed=0:00:17.61    frame=  905 fps= 50 q=28.0 size=   51712KiB time=00:00:36.22 bitrate=11694.6kbits/s speed=   2x elapsed=0:00:18.13    frame=  930 fps= 50 q=28.0 size=   54016KiB time=00:00:37.29 bitrate=11866.2kbits/s speed=   2x elapsed=0:00:18.66    frame=  954 fps= 50 q=28.0 size=   56832KiB time=00:00:38.22 bitrate=12178.3kbits/s speed=1.99x elapsed=0:00:19.18    frame=  977 fps= 50 q=28.0 size=   59648KiB time=00:00:39.16 bitrate=12475.4kbits/s speed=1.99x elapsed=0:00:19.69    frame=  998 fps= 49 q=28.0 size=   61952KiB time=00:00:39.97 bitrate=12694.5kbits/s speed=1.98x elapsed=0:00:20.21    frame= 1018 fps= 49 q=28.0 size=   64512KiB time=00:00:40.91 bitrate=12915.9kbits/s speed=1.97x elapsed=0:00:20.73    frame= 1044 fps= 49 q=28.0 size=   67328KiB time=00:00:41.85 bitrate=13177.4kbits/s speed=1.97x elapsed=0:00:21.28    frame= 1067 fps= 49 q=28.0 size=   70144KiB time=00:00:42.79 bitrate=13427.4kbits/s speed=1.96x elapsed=0:00:21.81    frame= 1091 fps= 49 q=28.0 size=   72448KiB time=00:00:46.42 bitrate=12784.9kbits/s speed=2.08x elapsed=0:00:22.33    frame= 1115 fps= 49 q=28.0 size=   74752KiB time=00:00:47.36 bitrate=12930.1kbits/s speed=2.07x elapsed=0:00:22.83    frame= 1144 fps= 49 q=28.0 size=   77568KiB time=00:00:48.51 bitrate=13098.6kbits/s speed=2.08x elapsed=0:00:23.35    frame= 1175 fps= 49 q=28.0 size=   80640KiB time=00:00:49.74 bitrate=13278.6kbits/s speed=2.08x elapsed=0:00:23.87    frame= 1199 fps= 49 q=28.0 size=   82944KiB time=00:00:50.73 bitrate=13393.8kbits/s speed=2.08x elapsed=0:00:24.38    frame= 1223 fps= 49 q=28.0 size=   85248KiB time=00:00:51.66 bitrate=13515.8kbits/s speed=2.07x elapsed=0:00:24.90    frame= 1247 fps= 49 q=28.0 size=   87552KiB time=00:00:52.65 bitrate=13622.4kbits/s speed=2.07x elapsed=0:00:25.41    frame= 1275 fps= 49 q=28.0 size=   90112KiB time=00:00:53.71 bitrate=13742.3kbits/s speed=2.07x elapsed=0:00:25.93    frame= 1299 fps= 49 q=28.0 size=   92416KiB time=00:00:54.69 bitrate=13840.8kbits/s speed=2.07x elapsed=0:00:26.44    frame= 1325 fps= 49 q=28.0 size=   95488KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:26.96    frame= 1353 fps= 49 q=28.0 size=   98048KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:27.48    frame= 1382 fps= 49 q=-1.0 size=  100864KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:28.00    [out#0/mp4 @ 0000016b7894d6c0] video:101263KiB audio:621KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.033924%
+frame= 1393 fps= 50 q=-1.0 Lsize=  101918KiB time=00:00:55.68 bitrate=14994.9kbits/s speed=1.98x elapsed=0:00:28.05    
+[libx264 @ 0000016b767abf00] frame I:10    Avg QP:22.86  size:446669
+[libx264 @ 0000016b767abf00] frame P:398   Avg QP:25.52  size:134346
+[libx264 @ 0000016b767abf00] frame B:985   Avg QP:27.20  size: 46453
+[libx264 @ 0000016b767abf00] consecutive B-frames:  5.7%  0.1%  0.0% 94.2%
+[libx264 @ 0000016b767abf00] mb I  I16..4:  8.2% 74.7% 17.1%
+[libx264 @ 0000016b767abf00] mb P  I16..4:  0.4% 13.2%  0.6%  P16..4: 48.1% 11.2% 12.3%  0.0%  0.0%    skip:14.3%
+[libx264 @ 0000016b767abf00] mb B  I16..4:  0.5%  5.4%  0.0%  B16..8: 39.1%  3.0%  1.1%  direct: 4.1%  skip:46.8%  L0:52.1% L1:42.0% BI: 5.8%
+[libx264 @ 0000016b767abf00] 8x8 transform intra:90.9% inter:78.0%
+[libx264 @ 0000016b767abf00] coded y,uvDC,uvAC intra: 87.2% 99.9% 99.9% inter: 16.4% 41.5% 22.4%
+[libx264 @ 0000016b767abf00] i16 v,h,dc,p: 68% 14% 13%  6%
+[libx264 @ 0000016b767abf00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10%  6% 50%  6%  6%  7%  5%  6%  5%
+[libx264 @ 0000016b767abf00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11%  7% 25%  9% 11% 13%  9%  8%  7%
+[libx264 @ 0000016b767abf00] i8c dc,h,v,p: 89%  2%  4%  5%
+[libx264 @ 0000016b767abf00] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0000016b767abf00] ref P L0: 32.8%  7.9% 46.4% 12.9%
+[libx264 @ 0000016b767abf00] ref B L0: 61.1% 31.9%  7.0%
+[libx264 @ 0000016b767abf00] ref B L1: 87.8% 12.2%
+[libx264 @ 0000016b767abf00] kb/s:14887.70
+[aac @ 0000016b767acdc0] Qavg: 65496.859
+ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.1.0 (Rev2, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libsvtjpegxs --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+  libavutil      61.  1.101 / 61.  1.101
+  libavcodec     63.  1.101 / 63.  1.101
+  libavformat    63.  1.101 / 63.  1.101
+  libavdevice    63.  1.101 / 63.  1.101
+  libavfilter    12.  1.101 / 12.  1.101
+  libswscale     10.  1.101 / 10.  1.101
+  libswresample   7.  1.101 /  7.  1.101
+Input #0, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\black_screen_303am_text_1791017531793.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 109270 kb/s
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #1, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\empty_chair_camera_1791016562705.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 111726 kb/s
+  Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #2, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_shocked_face_phone_1791017482267.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 149296 kb/s
+  Stream #2:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #3, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\black_screen_303am_text_1791017531793.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 109270 kb/s
+  Stream #3:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #4, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\phone_screen_whatsapp_voice_1791017403568.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 106549 kb/s
+  Stream #4:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #5, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_holding_phone_scared_1791030165441.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 172593 kb/s
+  Stream #5:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #6, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\empty_chair_camera_1791016562705.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 111726 kb/s
+  Stream #6:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #7, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\arjun_looking_behind_1791030195059.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 178730 kb/s
+  Stream #7:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+Input #8, image2, from 'C:\Users\anand\.gemini\antigravity-ide\brain\a8144a7d-d3ee-4178-a20f-33d7e7c5cad3\empty_chair_camera_1791016562705.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 111726 kb/s
+  Stream #8:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1376x768 [SAR 300:300 DAR 43:24], 25 fps, 25 tbr, 25 tbn
+[in#9/mp3 @ 0000029c6b939740] Estimating duration from bitrate, this may be inaccurate
+Input #9, mp3, from 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\continuous\scene_03_recording.wav':
+  Duration: 00:00:46.85, start: 0.000000, bitrate: 48 kb/s
+  Stream #9:0: Audio: mp3 (mp3float), 24000 Hz, mono, fltp, 48 kb/s
+Stream mapping:
+  Stream #0:0 (mjpeg) -> scale:default
+  Stream #1:0 (mjpeg) -> scale:default
+  Stream #2:0 (mjpeg) -> scale:default
+  Stream #3:0 (mjpeg) -> scale:default
+  Stream #4:0 (mjpeg) -> scale:default
+  Stream #5:0 (mjpeg) -> scale:default
+  Stream #6:0 (mjpeg) -> scale:default
+  Stream #7:0 (mjpeg) -> scale:default
+  Stream #8:0 (mjpeg) -> scale:default
+  concat:out:v0 -> Stream #0:0 (libx264)
+  Stream #9:0 -> #0:1 (mp3 (mp3float) -> aac (native))
+Press [q] to stop, [?] for help
+[aac @ 0000029c67f7f300] Too many bits 8192.000000 > 6144 per frame requested, clamping to max
+[swscaler @ 0000029c6f0aec40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c74a1e200] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c751d6240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c7615c240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c768d3300] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c77888240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c78023640] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c784ea240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029c79753280] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 0000029c67f7eb80] using SAR=1/1
+[libx264 @ 0000029c67f7eb80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000029c67f7eb80] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000029c67f7eb80] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=24 lookahead_threads=4 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\video\continuous\scene_03_recording.mp4':
+  Metadata:
+    encoder         : Lavf63.1.101
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 12800 tbn
+    Metadata:
+      encoder         : Lavc63.1.101 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 24000 Hz, mono, fltp, 144 kb/s
+    Metadata:
+      encoder         : Lavc63.1.101 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=00:00:00.89 bitrate=   0.4kbits/s speed=1.75x elapsed=0:00:00.51    frame=    0 fps=0.0 q=0.0 size=       0KiB time=00:00:02.51 bitrate=   0.2kbits/s speed=2.45x elapsed=0:00:01.02    frame=   26 fps= 17 q=28.0 size=     256KiB time=00:00:03.75 bitrate= 558.6kbits/s speed=2.44x elapsed=0:00:01.54    frame=   61 fps= 30 q=28.0 size=    1280KiB time=00:00:05.03 bitrate=2082.8kbits/s speed=2.45x elapsed=0:00:02.05    frame=   97 fps= 38 q=28.0 size=    2048KiB time=00:00:06.52 bitrate=2570.1kbits/s speed=2.53x elapsed=0:00:02.57    frame=  132 fps= 43 q=28.0 size=    2560KiB time=00:00:07.89 bitrate=2656.9kbits/s speed=2.56x elapsed=0:00:03.08    frame=  163 fps= 45 q=28.0 size=    3072KiB time=00:00:09.13 bitrate=2756.2kbits/s speed=2.54x elapsed=0:00:03.59    frame=  185 fps= 45 q=28.0 size=    4352KiB time=00:00:10.02 bitrate=3555.7kbits/s speed=2.43x elapsed=0:00:04.11    frame=  185 fps= 40 q=28.0 size=    4352KiB time=00:00:10.02 bitrate=3555.7kbits/s speed=2.17x elapsed=0:00:04.62    frame=  185 fps= 36 q=28.0 size=    4352KiB time=00:00:10.02 bitrate=3555.7kbits/s speed=1.94x elapsed=0:00:05.15    frame=  185 fps= 33 q=28.0 size=    4352KiB time=00:00:10.02 bitrate=3555.7kbits/s speed=1.77x elapsed=0:00:05.66    frame=  207 fps= 33 q=28.0 size=    5376KiB time=00:00:10.02 bitrate=4392.3kbits/s speed=1.62x elapsed=0:00:06.18    frame=  236 fps= 35 q=28.0 size=    6656KiB time=00:00:10.02 bitrate=5438.1kbits/s speed= 1.5x elapsed=0:00:06.69    frame=  269 fps= 37 q=28.0 size=    7936KiB time=00:00:10.79 bitrate=6022.6kbits/s speed= 1.5x elapsed=0:00:07.21    frame=  301 fps= 39 q=28.0 size=    9472KiB time=00:00:12.20 bitrate=6358.9kbits/s speed=1.58x elapsed=0:00:07.73    frame=  324 fps= 39 q=28.0 size=   10240KiB time=00:00:13.09 bitrate=6404.2kbits/s speed=1.59x elapsed=0:00:08.25    frame=  349 fps= 40 q=28.0 size=   11776KiB time=00:00:13.99 bitrate=6893.3kbits/s speed=1.59x elapsed=0:00:08.77    frame=  372 fps= 40 q=28.0 size=   13056KiB time=00:00:14.97 bitrate=7141.8kbits/s speed=1.61x elapsed=0:00:09.28    

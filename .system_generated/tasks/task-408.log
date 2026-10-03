@@ -1,0 +1,46 @@
+=======================================================
+STARTING MASTER 4-MINUTE EPISODE RENDER
+This will take approximately 6 hours on Intel Iris Xe.
+=======================================================
+1. Generating audio files...
+Generating full episode Hindi audio via edge-tts...
+Audio generation complete.
+2. Rendering 7200 frames via Blender Eevee...
+Traceback (most recent call last):
+  File "C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\scripts\build_episode.py", line 29, in <module>
+    arm.bones.active.name = "TORSO"
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'name' and no __dict__ for setting new attributes
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+3. Compiling final video and syncing audio...
+Generating full episode Hindi audio via edge-tts...
+Audio generation complete.
+ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.1.0 (Rev2, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libsvtjpegxs --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+  libavutil      61.  1.101 / 61.  1.101
+  libavcodec     63.  1.101 / 63.  1.101
+  libavformat    63.  1.101 / 63.  1.101
+  libavdevice    63.  1.101 / 63.  1.101
+  libavfilter    12.  1.101 / 12.  1.101
+  libswscale     10.  1.101 / 10.  1.101
+  libswresample   7.  1.101 /  7.  1.101
+[in#0 @ 000001c445558600] Could find no file or sequence with path 'C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\video\generated_shots\png_seq\frame_%04d.png' and index in the range 0-4
+[in#0 @ 000001c445555d40] Error opening input: No such file or directory
+Error opening input file C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\video\generated_shots\png_seq\frame_%04d.png.
+Error opening input files: No such file or directory
+Generating audio...
+Compiling final video with audio track...
+Command: ffmpeg -y -framerate 30 -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\video\generated_shots\png_seq\frame_%04d.png -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\voice_note_1.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\voice_note_2.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\voice_note_3.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\voice_note_4.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\kabir_1.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\arjun_1.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\kabir_2.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\arjun_2.wav -i C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\audio\dialogue\voice_note_final.wav -filter_complex [1:a]adelay=10000|10000[a1];[2:a]adelay=45000|45000[a2];[3:a]adelay=90000|90000[a3];[4:a]adelay=120000|120000[a4];[5:a]adelay=150000|150000[a5];[6:a]adelay=160000|160000[a6];[7:a]adelay=170000|170000[a7];[8:a]adelay=180000|180000[a8];[9:a]adelay=225000|225000[a9];[a1][a2][a3][a4][a5][a6][a7][a8][a9]amix=inputs=9:dropout_transition=2:normalize=0[aout] -map 0:v -map [aout] -c:v libx264 -pix_fmt yuv420p -c:a aac C:\Users\anand\Downloads\final_episode_303AM.mp4
+Traceback (most recent call last):
+  File "C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\scripts\compile_final.py", line 51, in <module>
+    subprocess.run(cmd, check=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-framerate', '30', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\video\\generated_shots\\png_seq\\frame_%04d.png', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\voice_note_1.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\voice_note_2.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\voice_note_3.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\voice_note_4.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\kabir_1.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\arjun_1.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\kabir_2.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\arjun_2.wav', '-i', 'C:\\Users\\anand\\.gemini\\antigravity-ide\\scratch\\HORROR_AI_PIPELINE\\audio\\dialogue\\voice_note_final.wav', '-filter_complex', '[1:a]adelay=10000|10000[a1];[2:a]adelay=45000|45000[a2];[3:a]adelay=90000|90000[a3];[4:a]adelay=120000|120000[a4];[5:a]adelay=150000|150000[a5];[6:a]adelay=160000|160000[a6];[7:a]adelay=170000|170000[a7];[8:a]adelay=180000|180000[a8];[9:a]adelay=225000|225000[a9];[a1][a2][a3][a4][a5][a6][a7][a8][a9]amix=inputs=9:dropout_transition=2:normalize=0[aout]', '-map', '0:v', '-map', '[aout]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', 'C:\\Users\\anand\\Downloads\\final_episode_303AM.mp4']' returned non-zero exit status 4294967294.
+=======================================================
+FINAL EPISODE COMPLETE!
+File saved to: C:\Users\anand\Downloads\final_episode_303AM.mp4
+=======================================================

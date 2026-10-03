@@ -1,0 +1,29 @@
+2026-10-03 11:05:24,730 - Pipeline - INFO - Initializing 3:03 AM Animation Pipeline...
+2026-10-03 11:05:24,730 - Pipeline - INFO - Loading shot list from shots.json...
+2026-10-03 11:05:24,732 - Pipeline - INFO - Loaded 3 shots for Scene 1.
+2026-10-03 11:05:24,732 - Pipeline - INFO - Verifying character rigs (Arjun, Kabir)... [MOCK]
+2026-10-03 11:05:25,733 - Pipeline - INFO - Verifying background assets (Hostel Room, Corridor)... [MOCK]
+2026-10-03 11:05:26,733 - Pipeline - INFO - Generating voice audio using hi-IN-MadhurNeural... [MOCK]
+2026-10-03 11:05:27,734 - Pipeline - INFO - Extracting visemes and phoneme timeline for lip-sync... [MOCK]
+2026-10-03 11:05:28,735 - Pipeline - INFO - Processing Shot 01_01 (2.5s)...
+2026-10-03 11:05:28,735 - Pipeline - INFO -   -> Camera: close_up | slow_push_in
+2026-10-03 11:05:28,736 - Pipeline - INFO -   -> Characters: []
+2026-10-03 11:05:28,736 - Pipeline - INFO -   -> Simulating 2D rig transforms for 75 frames...
+2026-10-03 11:05:29,236 - Pipeline - INFO - Processing Shot 01_02 (3.0s)...
+2026-10-03 11:05:29,236 - Pipeline - INFO -   -> Camera: extreme_close_up | static
+2026-10-03 11:05:29,236 - Pipeline - INFO -   -> Characters: ['Arjun']
+2026-10-03 11:05:29,236 - Pipeline - INFO -   -> Actions: ['lying in bed', 'head on pillow']
+2026-10-03 11:05:29,236 - Pipeline - INFO -   -> Facial: ['eyes closed', 'suddenly eyes snap open', 'pupils dilate slightly']
+2026-10-03 11:05:29,236 - Pipeline - INFO -   -> Simulating 2D rig transforms for 90 frames...
+2026-10-03 11:05:29,738 - Pipeline - INFO - Processing Shot 01_03 (4.5s)...
+2026-10-03 11:05:29,738 - Pipeline - INFO -   -> Camera: medium_shot | dolly_out
+2026-10-03 11:05:29,738 - Pipeline - INFO -   -> Characters: ['Arjun']
+2026-10-03 11:05:29,738 - Pipeline - INFO -   -> Actions: ['head turns slowly towards phone', 'arm reaches out', 'fingers grasp phone', 'lifts phone']
+2026-10-03 11:05:29,738 - Pipeline - INFO -   -> Facial: ['confused expression', 'blinking twice', 'eyebrows furrowed']
+2026-10-03 11:05:29,738 - Pipeline - INFO -   -> Simulating 2D rig transforms for 135 frames...
+2026-10-03 11:05:30,239 - Pipeline - INFO - Applying dynamic lighting (Blue phone glow, parallax layers)... [MOCK]
+2026-10-03 11:05:30,239 - Pipeline - INFO - Mixing SFX and ambient room tone (-22 dB)... [MOCK]
+2026-10-03 11:05:30,239 - Pipeline - INFO - Compositing shots with captions (Noto Sans Devanagari)... [MOCK]
+2026-10-03 11:05:30,239 - Pipeline - INFO - Running automated QC...
+2026-10-03 11:05:30,239 - Pipeline - INFO - QC Pass: Characters move, mouths sync, no static image zooming detected.
+2026-10-03 11:05:30,239 - Pipeline - INFO - Pipeline paused for Director approval. Please review initial test sequence.

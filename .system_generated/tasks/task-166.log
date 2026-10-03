@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\anand\.gemini\antigravity-ide\scratch\HORROR_AI_PIPELINE\scripts\blender_orchestrator.py", line 17, in <module>
+    scene.render.engine = 'BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in [e.identifier for e in bpy.types.RenderEngine.__subclasses__()] else 'BLENDER_EEVEE'
+                                                                           ^^^^^^^^^^^^
+AttributeError: type object 'HydraRenderEngine' has no attribute 'identifier'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
